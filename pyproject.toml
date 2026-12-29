@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tt-tapnextpp"
+version = "0.1.0"
+description = "TAPNext++ (google-deepmind/tapnet, online point tracking) on a Tenstorrent Blackhole p150a, with the upstream fp32 CPU reference"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+dependencies = ["torch>=2.4", "torchvision", "einops", "numpy", "opencv-python-headless"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["code"]
+include = ["tt_tapnextpp*"]
+
+[tool.setuptools.package-data]
+tt_tapnextpp = ["_vendor/*.json", "_vendor/tt_med_common/kernels/*.cpp"]
+
+[tool.pytest.ini_options]
+testpaths = ["code/tt_tapnextpp/tests"]
+markers = ["device: needs ttnn and a Tenstorrent device"]
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["packaging/evidence"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
+# Single-letter names and assigned lambdas are kept in the numeric code; they read like the reference math.
+ignore = ["E731", "E741"]
+
+[tool.ruff.lint.per-file-ignores]
+# Device tests import ttnn-backed modules after pytest.importorskip.
+"**/tests/*.py" = ["E402"]
+"**/__init__.py" = ["F401"]

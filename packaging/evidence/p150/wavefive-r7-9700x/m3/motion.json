@@ -1,0 +1,29 @@
+{
+ "clip": "knot_tying.mp4",
+ "clip_frames": 145,
+ "cv2": "4.8.1",
+ "numpy": "1.26.4",
+ "sequences": {
+  "frame0": {
+   "start_frame": 0,
+   "frames": 60,
+   "points": 144,
+   "size": [
+    640,
+    480
+   ],
+   "visible_fraction": 0.922316384180791
+  },
+  "frame200": {
+   "start_frame": 144,
+   "frames": 60,
+   "points": 144,
+   "size": [
+    640,
+    480
+   ],
+   "visible_fraction": 0.922316384180791
+  }
+ },
+ "motion_npz_sha256": "4d2ab8fb89d018414240ce42c2b59e9f3893a310d4d186e40940f83f2590fc26"
+}

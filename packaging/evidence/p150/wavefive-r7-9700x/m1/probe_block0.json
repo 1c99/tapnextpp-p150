@@ -1,0 +1,111 @@
+{
+ "clip": "knot_tying.mp4",
+ "frames": 2,
+ "tokens": 1168,
+ "points": 144,
+ "profile": "accurate",
+ "blocks": {
+  "0": {
+   "mirror_vs_fp32": [
+    {
+     "frame": 0,
+     "out": {
+      "pcc": 1.0,
+      "nrmse": 9e-07,
+      "max_abs": 1.34e-05,
+      "golden_absmax": 27.6978683
+     },
+     "h": {
+      "pcc": 1.0,
+      "nrmse": 1e-07,
+      "max_abs": 1e-06,
+      "golden_absmax": 12.2588625
+     },
+     "conv": {
+      "pcc": 1.0,
+      "nrmse": 1e-07,
+      "max_abs": 1.53e-05,
+      "golden_absmax": 104.6972656
+     }
+    },
+    {
+     "frame": 1,
+     "out": {
+      "pcc": 1.0,
+      "nrmse": 7.3e-06,
+      "max_abs": 0.0002859,
+      "golden_absmax": 36.3139648
+     },
+     "h": {
+      "pcc": 1.0,
+      "nrmse": 7e-06,
+      "max_abs": 0.0005432,
+      "golden_absmax": 11.446291
+     },
+     "conv": {
+      "pcc": 1.0,
+      "nrmse": 1e-07,
+      "max_abs": 1.53e-05,
+      "golden_absmax": 106.3517075
+     }
+    }
+   ],
+   "device_vs_fp32": [
+    {
+     "frame": 0,
+     "out": {
+      "pcc": 0.9999909,
+      "nrmse": 0.0042793,
+      "max_abs": 0.157877,
+      "golden_absmax": 27.6978683
+     },
+     "out_points": {
+      "pcc": 0.9999927,
+      "nrmse": 0.0038141,
+      "max_abs": 0.157877,
+      "golden_absmax": 24.8119144
+     },
+     "h": {
+      "pcc": 0.9999991,
+      "nrmse": 0.0017387,
+      "max_abs": 0.0197945,
+      "golden_absmax": 12.2588625
+     },
+     "conv": {
+      "pcc": 0.9999996,
+      "nrmse": 0.0013669,
+      "max_abs": 0.1798553,
+      "golden_absmax": 104.6972656
+     }
+    },
+    {
+     "frame": 1,
+     "out": {
+      "pcc": 0.9999902,
+      "nrmse": 0.0044908,
+      "max_abs": 0.1760483,
+      "golden_absmax": 36.3139648
+     },
+     "out_points": {
+      "pcc": 0.9999949,
+      "nrmse": 0.0037819,
+      "max_abs": 0.1760483,
+      "golden_absmax": 36.3139648
+     },
+     "h": {
+      "pcc": 0.999999,
+      "nrmse": 0.0017882,
+      "max_abs": 0.0196905,
+      "golden_absmax": 11.446291
+     },
+     "conv": {
+      "pcc": 0.9999997,
+      "nrmse": 0.0013862,
+      "max_abs": 0.1828918,
+      "golden_absmax": 106.3517075
+     }
+    }
+   ]
+  }
+ }
+}
